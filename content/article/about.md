@@ -47,7 +47,7 @@ That said if you do find something genuinely in bad taste, do report it!  Use th
 
 There's also a point to be made about how the technologies we use shape our view of the world. I'm hoping, by holding up this kaleidoscope to the Internet, you'll become more aware of the spectacles you were already wearing without thinking about them. It really does seem like a different reality.
 
-If this were the looking glass through which you viewed the the Internet, and I'm not making a serious suggestion that it should be, but if it were, then wouldn't you agree that your idea of the web would by seem be very different, more human?
+If this were the looking glass through which you viewed the Internet, and I'm not making a serious suggestion that it should be, but if it were, then wouldn't you agree that your idea of the web would by seem be very different, more human?
 
 # Further Reading
 
